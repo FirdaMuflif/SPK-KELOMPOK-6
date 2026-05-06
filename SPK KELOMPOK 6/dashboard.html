@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard SPK</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+    <h2>SPK</h2>
+    <ul>
+        <li data-page="dashboard">🏠 Dashboard</li>
+        <li data-page="data">📊 Data</li>
+        <li data-page="proses">⚙️ Proses</li>
+        <li id="logout">🚪 Logout</li>
+    </ul>
+</aside>
+
+<main class="main">
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="page active">
+    <div class="cards">
+        <div class="card stat">
+            <h4>Total Data</h4>
+            <p id="totalData">0</p>
+        </div>
+        <div class="card stat">
+            <h4>Terbaik</h4>
+            <p id="best">-</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <canvas id="chart"></canvas>
+    </div>
+</section>
+
+<!-- DATA -->
+<section id="data" class="page">
+    <h2>Data Alternatif</h2>
+
+    <div class="form">
+        <input id="nama" placeholder="Nama">
+        <input id="c1" type="number" placeholder="C1">
+        <input id="c2" type="number" placeholder="C2">
+        <input id="c3" type="number" placeholder="C3">
+        <button id="btnTambah">+ Tambah</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th><th>C1</th><th>C2</th><th>C3</th><th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tabel"></tbody>
+    </table>
+</section>
+
+<!-- PROSES -->
+<section id="proses" class="page">
+    <h2>Ranking SAW</h2>
+    <button id="btnHitung">Hitung Ranking</button>
+    <div id="ranking"></div>
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
